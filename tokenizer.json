@@ -1,0 +1,934 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "[UNK]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "Whitespace"
+  },
+  "post_processor": null,
+  "decoder": null,
+  "model": {
+    "type": "BPE",
+    "dropout": null,
+    "unk_token": null,
+    "continuing_subword_prefix": null,
+    "end_of_word_suffix": null,
+    "fuse_unk": false,
+    "byte_fallback": false,
+    "ignore_merges": false,
+    "vocab": {
+      "[UNK]": 0,
+      ".": 1,
+      "A": 2,
+      "B": 3,
+      "C": 4,
+      "D": 5,
+      "F": 6,
+      "G": 7,
+      "H": 8,
+      "I": 9,
+      "J": 10,
+      "L": 11,
+      "M": 12,
+      "N": 13,
+      "P": 14,
+      "S": 15,
+      "T": 16,
+      "U": 17,
+      "a": 18,
+      "b": 19,
+      "c": 20,
+      "d": 21,
+      "e": 22,
+      "f": 23,
+      "g": 24,
+      "h": 25,
+      "i": 26,
+      "k": 27,
+      "l": 28,
+      "m": 29,
+      "n": 30,
+      "o": 31,
+      "p": 32,
+      "q": 33,
+      "r": 34,
+      "s": 35,
+      "t": 36,
+      "u": 37,
+      "v": 38,
+      "w": 39,
+      "x": 40,
+      "y": 41,
+      "z": 42,
+      "in": 43,
+      "en": 44,
+      "ing": 45,
+      "el": 46,
+      "la": 47,
+      "lay": 48,
+      "play": 49,
+      "an": 50,
+      "ar": 51,
+      "at": 52,
+      "ce": 53,
+      "er": 54,
+      "ken": 55,
+      "on": 56,
+      "va": 57,
+      "Ar": 58,
+      "Le": 59,
+      "ac": 60,
+      "al": 61,
+      "bl": 62,
+      "bel": 63,
+      "ci": 64,
+      "eva": 65,
+      "is": 66,
+      "ieva": 67,
+      "ning": 68,
+      "nbel": 69,
+      "oken": 70,
+      "ence": 71,
+      "ell": 72,
+      "arning": 73,
+      "Learning": 74,
+      "ble": 75,
+      "ievable": 76,
+      "nbelievable": 77,
+      "In": 78,
+      "Mac": 79,
+      "Token": 80,
+      "ed": 81,
+      "fi": 82,
+      "gence": 83,
+      "hin": 84,
+      "iz": 85,
+      "ifi": 86,
+      "igence": 87,
+      "or": 88,
+      "ran": 89,
+      "th": 90,
+      "to": 91,
+      "ts": 92,
+      "tell": 93,
+      "tifi": 94,
+      "unbelievable": 95,
+      "playing": 96,
+      "player": 97,
+      "Artifi": 98,
+      "cial": 99,
+      "Intell": 100,
+      "Machin": 101,
+      "Tokeniz": 102,
+      "Artificial": 103,
+      "Intelligence": 104,
+      "Machine": 105,
+      "Bac": 106,
+      "CS": 107,
+      "Ch": 108,
+      "De": 109,
+      "Do": 110,
+      "Dat": 111,
+      "Fr": 112,
+      "Fla": 113,
+      "GP": 114,
+      "HT": 115,
+      "Hell": 116,
+      "Ja": 117,
+      "LP": 118,
+      "Lan": 119,
+      "ML": 120,
+      "Nat": 121,
+      "NLP": 122,
+      "Pr": 123,
+      "Py": 124,
+      "Play": 125,
+      "Sc": 126,
+      "Sci": 127,
+      "Unbelievable": 128,
+      "ag": 129,
+      "bran": 130,
+      "ch": 131,
+      "co": 132,
+      "con": 133,
+      "ep": 134,
+      "es": 135,
+      "ex": 136,
+      "for": 137,
+      "gu": 138,
+      "ip": 139,
+      "ion": 140,
+      "ld": 141,
+      "me": 142,
+      "ming": 143,
+      "of": 144,
+      "oce": 145,
+      "qu": 146,
+      "ral": 147,
+      "rip": 148,
+      "sk": 149,
+      "ss": 150,
+      "sed": 151,
+      "sfor": 152,
+      "ten": 153,
+      "token": 154,
+      "tran": 155,
+      "tex": 156,
+      "ural": 157,
+      "used": 158,
+      "ver": 159,
+      "wel": 160,
+      "wor": 161,
+      "yan": 162,
+      "into": 163,
+      "played": 164,
+      "ares": 165,
+      "atGP": 166,
+      "ation": 167,
+      "kend": 168,
+      "onten": 169,
+      "vaSc": 170,
+      "Aryan": 171,
+      "the": 172,
+      "thon": 173,
+      "tsqu": 174,
+      "players": 175,
+      "Tokenizer": 176,
+      "Tokenization": 177,
+      "Backend": 178,
+      "CSS": 179,
+      "ChatGP": 180,
+      "Deep": 181,
+      "Dotsqu": 182,
+      "Data": 183,
+      "Fronten": 184,
+      "Flask": 185,
+      "HTML": 186,
+      "Hello": 187,
+      "JavaSc": 188,
+      "Langu": 189,
+      "Natural": 190,
+      "Proce": 191,
+      "Python": 192,
+      "Playing": 193,
+      "Science": 194,
+      "age": 195,
+      "branch": 196,
+      "come": 197,
+      "conver": 198,
+      "ript": 199,
+      "ssing": 200,
+      "sforming": 201,
+      "tokens": 202,
+      "transforming": 203,
+      "text": 204,
+      "welcome": 205,
+      "world": 206,
+      "ChatGPT": 207,
+      "Dotsquares": 208,
+      "Frontend": 209,
+      "JavaScript": 210,
+      "Language": 211,
+      "Processing": 212,
+      "converts": 213
+    },
+    "merges": [
+      [
+        "i",
+        "n"
+      ],
+      [
+        "e",
+        "n"
+      ],
+      [
+        "in",
+        "g"
+      ],
+      [
+        "e",
+        "l"
+      ],
+      [
+        "l",
+        "a"
+      ],
+      [
+        "la",
+        "y"
+      ],
+      [
+        "p",
+        "lay"
+      ],
+      [
+        "a",
+        "n"
+      ],
+      [
+        "a",
+        "r"
+      ],
+      [
+        "a",
+        "t"
+      ],
+      [
+        "c",
+        "e"
+      ],
+      [
+        "e",
+        "r"
+      ],
+      [
+        "k",
+        "en"
+      ],
+      [
+        "o",
+        "n"
+      ],
+      [
+        "v",
+        "a"
+      ],
+      [
+        "A",
+        "r"
+      ],
+      [
+        "L",
+        "e"
+      ],
+      [
+        "a",
+        "c"
+      ],
+      [
+        "a",
+        "l"
+      ],
+      [
+        "b",
+        "l"
+      ],
+      [
+        "b",
+        "el"
+      ],
+      [
+        "c",
+        "i"
+      ],
+      [
+        "e",
+        "va"
+      ],
+      [
+        "i",
+        "s"
+      ],
+      [
+        "i",
+        "eva"
+      ],
+      [
+        "n",
+        "ing"
+      ],
+      [
+        "n",
+        "bel"
+      ],
+      [
+        "o",
+        "ken"
+      ],
+      [
+        "en",
+        "ce"
+      ],
+      [
+        "el",
+        "l"
+      ],
+      [
+        "ar",
+        "ning"
+      ],
+      [
+        "Le",
+        "arning"
+      ],
+      [
+        "bl",
+        "e"
+      ],
+      [
+        "ieva",
+        "ble"
+      ],
+      [
+        "nbel",
+        "ievable"
+      ],
+      [
+        "I",
+        "n"
+      ],
+      [
+        "M",
+        "ac"
+      ],
+      [
+        "T",
+        "oken"
+      ],
+      [
+        "e",
+        "d"
+      ],
+      [
+        "f",
+        "i"
+      ],
+      [
+        "g",
+        "ence"
+      ],
+      [
+        "h",
+        "in"
+      ],
+      [
+        "i",
+        "z"
+      ],
+      [
+        "i",
+        "fi"
+      ],
+      [
+        "i",
+        "gence"
+      ],
+      [
+        "o",
+        "r"
+      ],
+      [
+        "r",
+        "an"
+      ],
+      [
+        "t",
+        "h"
+      ],
+      [
+        "t",
+        "o"
+      ],
+      [
+        "t",
+        "s"
+      ],
+      [
+        "t",
+        "ell"
+      ],
+      [
+        "t",
+        "ifi"
+      ],
+      [
+        "u",
+        "nbelievable"
+      ],
+      [
+        "play",
+        "ing"
+      ],
+      [
+        "play",
+        "er"
+      ],
+      [
+        "Ar",
+        "tifi"
+      ],
+      [
+        "ci",
+        "al"
+      ],
+      [
+        "In",
+        "tell"
+      ],
+      [
+        "Mac",
+        "hin"
+      ],
+      [
+        "Token",
+        "iz"
+      ],
+      [
+        "Artifi",
+        "cial"
+      ],
+      [
+        "Intell",
+        "igence"
+      ],
+      [
+        "Machin",
+        "e"
+      ],
+      [
+        "B",
+        "ac"
+      ],
+      [
+        "C",
+        "S"
+      ],
+      [
+        "C",
+        "h"
+      ],
+      [
+        "D",
+        "e"
+      ],
+      [
+        "D",
+        "o"
+      ],
+      [
+        "D",
+        "at"
+      ],
+      [
+        "F",
+        "r"
+      ],
+      [
+        "F",
+        "la"
+      ],
+      [
+        "G",
+        "P"
+      ],
+      [
+        "H",
+        "T"
+      ],
+      [
+        "H",
+        "ell"
+      ],
+      [
+        "J",
+        "a"
+      ],
+      [
+        "L",
+        "P"
+      ],
+      [
+        "L",
+        "an"
+      ],
+      [
+        "M",
+        "L"
+      ],
+      [
+        "N",
+        "at"
+      ],
+      [
+        "N",
+        "LP"
+      ],
+      [
+        "P",
+        "r"
+      ],
+      [
+        "P",
+        "y"
+      ],
+      [
+        "P",
+        "lay"
+      ],
+      [
+        "S",
+        "c"
+      ],
+      [
+        "S",
+        "ci"
+      ],
+      [
+        "U",
+        "nbelievable"
+      ],
+      [
+        "a",
+        "g"
+      ],
+      [
+        "b",
+        "ran"
+      ],
+      [
+        "c",
+        "h"
+      ],
+      [
+        "c",
+        "o"
+      ],
+      [
+        "c",
+        "on"
+      ],
+      [
+        "e",
+        "p"
+      ],
+      [
+        "e",
+        "s"
+      ],
+      [
+        "e",
+        "x"
+      ],
+      [
+        "f",
+        "or"
+      ],
+      [
+        "g",
+        "u"
+      ],
+      [
+        "i",
+        "p"
+      ],
+      [
+        "i",
+        "on"
+      ],
+      [
+        "l",
+        "d"
+      ],
+      [
+        "m",
+        "e"
+      ],
+      [
+        "m",
+        "ing"
+      ],
+      [
+        "o",
+        "f"
+      ],
+      [
+        "o",
+        "ce"
+      ],
+      [
+        "q",
+        "u"
+      ],
+      [
+        "r",
+        "al"
+      ],
+      [
+        "r",
+        "ip"
+      ],
+      [
+        "s",
+        "k"
+      ],
+      [
+        "s",
+        "s"
+      ],
+      [
+        "s",
+        "ed"
+      ],
+      [
+        "s",
+        "for"
+      ],
+      [
+        "t",
+        "en"
+      ],
+      [
+        "t",
+        "oken"
+      ],
+      [
+        "t",
+        "ran"
+      ],
+      [
+        "t",
+        "ex"
+      ],
+      [
+        "u",
+        "ral"
+      ],
+      [
+        "u",
+        "sed"
+      ],
+      [
+        "v",
+        "er"
+      ],
+      [
+        "w",
+        "el"
+      ],
+      [
+        "w",
+        "or"
+      ],
+      [
+        "y",
+        "an"
+      ],
+      [
+        "in",
+        "to"
+      ],
+      [
+        "play",
+        "ed"
+      ],
+      [
+        "ar",
+        "es"
+      ],
+      [
+        "at",
+        "GP"
+      ],
+      [
+        "at",
+        "ion"
+      ],
+      [
+        "ken",
+        "d"
+      ],
+      [
+        "on",
+        "ten"
+      ],
+      [
+        "va",
+        "Sc"
+      ],
+      [
+        "Ar",
+        "yan"
+      ],
+      [
+        "th",
+        "e"
+      ],
+      [
+        "th",
+        "on"
+      ],
+      [
+        "ts",
+        "qu"
+      ],
+      [
+        "player",
+        "s"
+      ],
+      [
+        "Tokeniz",
+        "er"
+      ],
+      [
+        "Tokeniz",
+        "ation"
+      ],
+      [
+        "Bac",
+        "kend"
+      ],
+      [
+        "CS",
+        "S"
+      ],
+      [
+        "Ch",
+        "atGP"
+      ],
+      [
+        "De",
+        "ep"
+      ],
+      [
+        "Do",
+        "tsqu"
+      ],
+      [
+        "Dat",
+        "a"
+      ],
+      [
+        "Fr",
+        "onten"
+      ],
+      [
+        "Fla",
+        "sk"
+      ],
+      [
+        "HT",
+        "ML"
+      ],
+      [
+        "Hell",
+        "o"
+      ],
+      [
+        "Ja",
+        "vaSc"
+      ],
+      [
+        "Lan",
+        "gu"
+      ],
+      [
+        "Nat",
+        "ural"
+      ],
+      [
+        "Pr",
+        "oce"
+      ],
+      [
+        "Py",
+        "thon"
+      ],
+      [
+        "Play",
+        "ing"
+      ],
+      [
+        "Sci",
+        "ence"
+      ],
+      [
+        "ag",
+        "e"
+      ],
+      [
+        "bran",
+        "ch"
+      ],
+      [
+        "co",
+        "me"
+      ],
+      [
+        "con",
+        "ver"
+      ],
+      [
+        "rip",
+        "t"
+      ],
+      [
+        "ss",
+        "ing"
+      ],
+      [
+        "sfor",
+        "ming"
+      ],
+      [
+        "token",
+        "s"
+      ],
+      [
+        "tran",
+        "sforming"
+      ],
+      [
+        "tex",
+        "t"
+      ],
+      [
+        "wel",
+        "come"
+      ],
+      [
+        "wor",
+        "ld"
+      ],
+      [
+        "ChatGP",
+        "T"
+      ],
+      [
+        "Dotsqu",
+        "ares"
+      ],
+      [
+        "Fronten",
+        "d"
+      ],
+      [
+        "JavaSc",
+        "ript"
+      ],
+      [
+        "Langu",
+        "age"
+      ],
+      [
+        "Proce",
+        "ssing"
+      ],
+      [
+        "conver",
+        "ts"
+      ]
+    ]
+  }
+}
